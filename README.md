@@ -40,3 +40,7 @@ Outcome: state=Done turns=5 fallbacks=0
 ## License
 
 AGPL-3.0-only. See [../LICENSE](../LICENSE).
+
+## UI
+
+Agent Console (Raylight design, same for all 20 tools): `cargo run --bin ui -- 7878`, then open http://127.0.0.1:7878 — see [UI.md](UI.md).
